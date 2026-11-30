@@ -1,9 +1,8 @@
-void main() {
-  final expense1 = Expense(
-    title: "Breakfast",
-    amount: 1.25,
-    date: DateTime.now(),
-  );
+import 'package:flutter/material.dart';
+import 'package:w10/ui/expense_screen.dart';
 
-  print(expense1.toString());
+void main() {
+  runApp(
+    const MaterialApp(debugShowCheckedModeBanner: false, home: ExpenseScreen()),
+  );
 }
